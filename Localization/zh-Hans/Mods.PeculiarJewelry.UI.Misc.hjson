@@ -50,7 +50,7 @@ StorageHelp:
 	[c/AAFFAA:对于首饰]：
 	“material”——匹配材料；“jewelrytier”——匹配首饰级别。
 	[c/AAFFAA:对于宝石]：
-	“tier”——匹配宝石级别；“cut”——匹配切割次数；“type”——匹配首饰类型（主要或次级）；“sub”——匹配宝石上的任意次要属性；“successfulcuts”——匹配成功切割次数。
+	“tier”——匹配宝石级别；“cut”——匹配切割次数；“type”——匹配宝石类型（主要或次级）；“sub”——匹配宝石上的任意次要属性；“successfulcuts”——匹配成功切割次数。
 	[c/AAFFAA:例如：]
 	“material:iron jewelrytier:extravagant sub:vigor”
 	可以找出任何至少带有1个活力次要属性的华贵铁质首饰。
