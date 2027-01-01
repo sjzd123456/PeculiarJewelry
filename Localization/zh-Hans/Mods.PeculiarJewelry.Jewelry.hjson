@@ -3,7 +3,7 @@ Main: 主
 Sub: 副
 //Used for tooltips
 TierTooltip: 第{0}级宝石
-CutsRemaining: "次切割剩余"
+CutsRemaining: " 次剩余"
 HoldShift: 按住Shift键查看属性
 ChanceTo: "有{0}%的几率"
 // Custom tooltips
