@@ -130,7 +130,7 @@ Amber: {
 
 MoonstoneSword: {
 	DisplayName: 远古之剑
-	Description: 获得{0}把与你并肩作战的剑
+	Description: 召唤 {0} 把与你并肩作战的剑
 }
 
 SoulAgony: {
