@@ -51,7 +51,7 @@ DeathMineDesecration: {
 }
 
 BossHealDesecration: {
-	Name: 老板恢复生命
+	Name: Boss恢复生命
 	Description: Boss 会恢复最大生命值的25%，分别在其生命值降至2/3和1/3时触发
 }
 
@@ -61,8 +61,8 @@ DebuffNPCDesecration: {
 }
 
 BossEnragementDesecration: {
-	Name: 愤怒的老板
-	Description: 每堆叠增加老板伤害100%，增加防御75%，增加伤害抗性10%，移动速度增加100%或150%
+	Name: 狂暴的Boss
+	Description: 每堆叠增加Boss伤害100%，增加防御75%，增加伤害抗性10%，移动速度增加100%或150%
 }
 
 EliteNPCDesecration: {
