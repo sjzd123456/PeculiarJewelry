@@ -9,8 +9,8 @@ ChanceTo: "有{0}%的几率"
 // Custom tooltips
 CatEyeMaterial: 提供100%的{0}加成。
 CatEyeHalf: 提供50%的{0}加成。
-SoulstoneClass: 幽灵造成[c/{0}:{1}伤害]
-SoulstoneDebuff: 幽灵击中敌人时，附加{0}%的[c/888888:{1}缠身]效果
+SoulstoneClass: 幽灵攻击视为 [c/{0}:{1} damage] 
+SoulstoneDebuff: 幽灵命中敌人时，附加 {0}% 强度的 [c/888888:{1}] 减益
 
 TierPrefixes: {
 	Natural: 自然
