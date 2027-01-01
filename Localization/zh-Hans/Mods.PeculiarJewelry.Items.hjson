@@ -2180,7 +2180,7 @@ LuminiteAnklet: {
 }
 
 How2GetRich: {
-	DisplayName: 快速致富 2
+	DisplayName: 快速致富手册
 	Tooltip:
 		'''
 		允许你手工制造任意品质的珠宝
